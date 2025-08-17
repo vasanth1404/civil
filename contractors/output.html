@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estimate Output</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('background.jpg') no-repeat center center/cover;
+    }
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: rgba(0, 0, 0, 0.9);
+    }
+    .navbar a {
+      color: white !important;
+      font-weight: bold;
+    }
+    .container {
+      margin-top: 80px;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 12px;
+    }
+    .card {
+      box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-dark navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand ms-3" href="#">🏗️ Construction Estimate</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h1 class="text-center fw-bold mb-4">Estimated Construction Report</h1>
+
+    <div class="card">
+      <div class="card-body">
+        <h4 class="card-title mb-4">Summary</h4>
+        <p><strong>Total Built-up Area:</strong> <span id="builtupArea"></span></p>
+        <p><strong>Cement:</strong> <span id="cementQty"></span></p>
+        <p><strong>Steel:</strong> <span id="steelQty"></span></p>
+        <p><strong>Sand:</strong> <span id="sandQty"></span></p>
+        <p><strong>Bricks:</strong> <span id="bricksQty"></span></p>
+        <p><strong>Material Cost:</strong> <span id="materialCost"></span></p>
+        <p><strong>Labour Cost:</strong> <span id="labourCost"></span></p>
+        <p><strong>Plumbing Cost:</strong> <span id="plumbingCost"></span></p>
+        <p><strong>Electrical Cost:</strong> <span id="electricalCost"></span></p>
+        <hr />
+        <p class="fs-5 fw-bold text-success"><strong>Grand Total Estimate:</strong> <span id="grandTotal"></span></p>
+        <hr />
+        <p><strong>Additional Requirements:</strong> <span id="req"></span></p>
+        <p><strong>Recommended Contractors:</strong></p>
+        <ul id="contractorsList"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
